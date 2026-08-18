@@ -1,0 +1,102 @@
+// ==========================================================================
+// AlgoSimple Zones & World Map Data
+// ==========================================================================
+
+export const ZONES = [
+  {
+    id: 'zone-1',
+    number: '01',
+    title: 'The Beginning',
+    subtitle: 'Genesis of Code',
+    description: 'Awaken the digital realm by mastering variables, primitive data types, logical operators, and elemental conditions.',
+    icon: 'Sparkles',
+    color: '#4F8CFF',
+    accentGradient: 'linear-gradient(135deg, #4F8CFF 0%, #00F0FF 100%)',
+    bgGlow: 'rgba(79, 140, 255, 0.2)',
+    requiredLevel: 1,
+    requiredXP: 0,
+    topics: ['Variables & Const', 'Data Types', 'Arithmetic Operators', 'Boolean Logic'],
+    rewardBadge: 'Initiate of Code',
+    discoveryReward: 'Memory Allocation Matrix'
+  },
+  {
+    id: 'zone-2',
+    number: '02',
+    title: 'The Flow',
+    subtitle: 'Stream of Execution',
+    description: 'Control the direction of computation with conditional branching, iterative while loops, and for loops.',
+    icon: 'GitFork',
+    color: '#06B6D4',
+    accentGradient: 'linear-gradient(135deg, #06B6D4 0%, #3B82F6 100%)',
+    bgGlow: 'rgba(6, 182, 212, 0.2)',
+    requiredLevel: 2,
+    requiredXP: 150,
+    topics: ['if / else Branches', 'While Loops', 'For Iteration', 'Break & Continue'],
+    rewardBadge: 'Flow Master',
+    discoveryReward: 'Mechanical Loop Reactor'
+  },
+  {
+    id: 'zone-3',
+    number: '03',
+    title: 'The Data Lab',
+    subtitle: 'Structures of Information',
+    description: 'Manipulate multidimensional arrays, key-value objects, string parsing, and sequential collection algorithms.',
+    icon: 'Layers',
+    color: '#8B5CF6',
+    accentGradient: 'linear-gradient(135deg, #8B5CF6 0%, #D946EF 100%)',
+    bgGlow: 'rgba(139, 92, 246, 0.2)',
+    requiredLevel: 3,
+    requiredXP: 400,
+    topics: ['Array Transformation', 'Object Mappings', 'String Algorithms', 'Collection Indexing'],
+    rewardBadge: 'Data Architect',
+    discoveryReward: 'Dynamic Memory Grid'
+  },
+  {
+    id: 'zone-4',
+    number: '04',
+    title: 'Algorithm Valley',
+    subtitle: 'The Pursuit of Efficiency',
+    description: 'Discover fundamental searching and sorting algorithms. Compare linear scans versus logarithmic divide-and-conquer binary search.',
+    icon: 'Activity',
+    color: '#10B981',
+    accentGradient: 'linear-gradient(135deg, #10B981 0%, #34D399 100%)',
+    bgGlow: 'rgba(16, 185, 129, 0.2)',
+    requiredLevel: 5,
+    requiredXP: 800,
+    topics: ['Linear Search', 'Binary Search', 'Bubble Sort', 'Selection Sort'],
+    rewardBadge: 'Algorithm Pioneer',
+    discoveryReward: 'Quantum Sorting Engine'
+  },
+  {
+    id: 'zone-5',
+    number: '05',
+    title: 'The Logic Core',
+    subtitle: 'Recursive Dimensions',
+    description: 'Deconstruct complex computational problems using modular functions, call stack recursion, and Big-O asymptotic analysis.',
+    icon: 'Cpu',
+    color: '#FF9F0A',
+    accentGradient: 'linear-gradient(135deg, #FF9F0A 0%, #F59E0B 100%)',
+    bgGlow: 'rgba(255, 159, 10, 0.2)',
+    requiredLevel: 8,
+    requiredXP: 1400,
+    topics: ['Functions & Scopes', 'Recursion Base Cases', 'Call Stack Behavior', 'Time & Space Complexity'],
+    rewardBadge: 'Logic Overlord',
+    discoveryReward: 'Recursive Logic Core'
+  },
+  {
+    id: 'zone-6',
+    number: '06',
+    title: 'The Advanced Gate',
+    subtitle: 'Higher Topologies',
+    description: 'Conquer non-linear structures: Stacks, Queues, Binary Search Trees, and Graph Traversal algorithms.',
+    icon: 'Boxes',
+    color: '#EC4899',
+    accentGradient: 'linear-gradient(135deg, #EC4899 0%, #8B5CF6 100%)',
+    bgGlow: 'rgba(236, 72, 153, 0.2)',
+    requiredLevel: 12,
+    requiredXP: 2200,
+    topics: ['Stack LIFO & Queue FIFO', 'Binary Search Trees', 'Tree Traversals', 'Graph Adjacency'],
+    rewardBadge: 'Grandmaster of Algorism',
+    discoveryReward: 'Gateway to Infinite Computation'
+  }
+];
